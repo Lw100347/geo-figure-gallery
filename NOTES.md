@@ -1,0 +1,72 @@
+# 检索与筛选记录
+
+检索日期：2026-12-21。数据源为画廊静态接口，说明见 https://daydayup-xq.github.io/cns-paper-figure-gallery/llms.txt 。词条两跳检索每词最多返回 24 条排序靠前命中，下表命中数为接口返回条数，不代表全库总数。
+
+## 指定关键词命中数
+
+| 关键词 | 命中数 |
+|---|---|
+| geophysics | 0 |
+| seismic | 12 |
+| inversion | 10 |
+| subsurface | 9 |
+| tomography | 24 |
+| electromagnetic | 15 |
+| physics-informed | 0 |
+| deep learning | 4 |
+| neural network | 2 |
+| geological | 13 |
+| earth | 24 |
+| mining | 24 |
+| coal | 0 |
+| data fusion | 0 |
+| digital twin | 1 |
+| uncertainty | 24 |
+| benchmark | 24 |
+| 3d | 0 |
+
+说明：geophysics、physics-informed、coal、data fusion 在词条索引中无命中，3d 词条分片不存在。相关图件改由 seismic、subsurface、fusion、multimodal、dimensional 等词与学科分片补入。coal 无命中说明画廊内无煤炭主题图，矿业方向靠 mining 词与矿区空间图版式对标。
+
+## 补充同义词命中数
+
+| 关键词 | 命中数 |
+|---|---|
+| waveform | 5 |
+| crust | 8 |
+| fault | 17 |
+| groundwater | 10 |
+| mantle | 24 |
+| reservoir | 24 |
+| graph | 24 |
+| multimodal | 24 |
+| fusion | 24 |
+| sensing | 24 |
+| dimensional | 24 |
+
+## 学科与图型分片
+
+| 分片 | 总命中 | 返回 |
+|---|---|---|
+| hero-disc-energy-env-pat-pipeline | 67 | 40 |
+| hero-disc-ai-comp-pat-pipeline | 293 | 40 |
+| hero-disc-phys-eng-pat-pipeline | 102 | 40 |
+| hero-disc-energy-env-pat-multipanel | 509 | 40 |
+| results-disc-energy-env-pat-quantitative-benchmark | 253 | 40 |
+| results-disc-ai-comp-pat-quantitative-benchmark | 114 | 40 |
+
+## 筛选标准
+
+候选池 575 张，保留 67 张。保留标准：
+
+1. 与五条技术线至少一条直接相关，或方法版式可迁移到反演、融合、图结构模型与透明地质展示。
+2. 优先 Nature、Science、Cell 正刊，其次高影响子刊。流程图与定量结果图优先。
+3. 同一论文最多保留 2 张，通常为主图加一张结果图。
+4. 剔除纯生物医学、纯化学、纯天文且版式不可迁移的图。inversion 命中的染色体倒位、tomography 命中的冷冻电镜、mining 命中的数据挖掘类生物论文、benchmark 命中的组学与临床图均按此剔除。
+5. 保留少量跨学科方法图，如数字孪生、不确定性校准、图神经网络与逆设计扩散模型，只借版式与配色，不借科学内容。
+
+## 未覆盖方向
+
+1. 煤炭与煤矿井下主题在画廊中基本空白，工作面透明地质只能用矿业空间图、数字孪生与不确定性图对标版式。
+2. 瞬变电磁与电阻率法无直接命中，大地电磁只有 1 张入选，电磁法图件需另找地球物理专业期刊对标。
+3. 物理约束神经网络无直接命中，用物理引导深度学习与地球物理信息建模两张近似对标。
+4. 画廊只收 2024 至 2026 年 CNS 体系图件，煤炭地质与矿井物探专业期刊的图件规范仍以目标期刊指南为准。

@@ -1,0 +1,2878 @@
+{
+  "name": "煤地物探图件参考仓库",
+  "purpose": "为煤炭地质、矿井物探与智能化论文绘图提供顶刊对标图元数据索引，只存元数据不存图片",
+  "source_gallery": "https://daydayup-xq.github.io/cns-paper-figure-gallery/",
+  "source_repo": "https://github.com/daydayup-xq/cns-paper-figure-gallery",
+  "generated": "2026-12-21",
+  "total": 67,
+  "tech_line_counts": {
+    "多源地球物理数据融合": 10,
+    "三维地震与瞬变电磁联合反演": 19,
+    "物理约束深度学习反演": 14,
+    "图结构动态三维地质模型更新": 14,
+    "工作面透明地质保障": 10
+  },
+  "keyword_hits": {
+    "geophysics": 0,
+    "seismic": 12,
+    "inversion": 10,
+    "subsurface": 9,
+    "tomography": 24,
+    "electromagnetic": 15,
+    "physics-informed": 0,
+    "deep learning": 4,
+    "neural network": 2,
+    "geological": 13,
+    "earth": 24,
+    "mining": 24,
+    "coal": 0,
+    "data fusion": 0,
+    "digital twin": 1,
+    "uncertainty": 24,
+    "benchmark": 24,
+    "3d": 0
+  },
+  "supplementary_hits": {
+    "waveform": 5,
+    "crust": 8,
+    "fault": 17,
+    "groundwater": 10,
+    "mantle": 24,
+    "reservoir": 24,
+    "graph": 24,
+    "multimodal": 24,
+    "fusion": 24,
+    "sensing": 24,
+    "dimensional": 24
+  },
+  "facet_hits": {
+    "hero-disc-energy-env-pat-pipeline": {
+      "total_matches": 67,
+      "returned": 40
+    },
+    "hero-disc-ai-comp-pat-pipeline": {
+      "total_matches": 293,
+      "returned": 40
+    },
+    "hero-disc-phys-eng-pat-pipeline": {
+      "total_matches": 102,
+      "returned": 40
+    },
+    "hero-disc-energy-env-pat-multipanel": {
+      "total_matches": 509,
+      "returned": 40
+    },
+    "results-disc-energy-env-pat-quantitative-benchmark": {
+      "total_matches": 253,
+      "returned": 40
+    },
+    "results-disc-ai-comp-pat-quantitative-benchmark": {
+      "total_matches": 114,
+      "returned": 40
+    }
+  },
+  "candidate_count": 575,
+  "copyright": "图片版权归原出版方所有，本仓库仅保存元数据与官方链接，供学术绘图参考，不下载不复制图片文件",
+  "items": [
+    {
+      "id": "nature-2026-pmc13017520",
+      "doc": 1169,
+      "title": "CO2 subsurface mineral storage by its co-injection with recirculating water",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-03-25",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10130-5",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10130-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13017520",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10130-5/MediaObjects/41586_2026_10130_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10130-5/MediaObjects/41586_2026_10130_Fig1_HTML.png",
+      "palette_hex": [
+        "#586776",
+        "#353748",
+        "#758998",
+        "#97B4CA",
+        "#C5D3EC"
+      ],
+      "color_families": [
+        "blue-teal",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 532,
+      "cites": 48,
+      "matched_keywords": [
+        "subsurface"
+      ],
+      "matched_facets": [],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Carbon capture and storage (CCS) has the potential to help nations meet their Paris Agreement CO2 reduction commitments1,2. The ability to capture CO2 within…"
+    },
+    {
+      "id": "nature-2026-10-1038-s41586-026-11115-0",
+      "doc": 185,
+      "title": "Evaluating space-based methane detection through a one-year blind test",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-10-14",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-11115-0",
+      "doi_url": "https://doi.org/10.1038/s41586-026-11115-0",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-10-1038-s41586-026-11115-0",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11115-0/MediaObjects/41586_2026_11115_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11115-0/MediaObjects/41586_2026_11115_Fig1_HTML.png",
+      "palette_hex": [
+        "#BAB9B9",
+        "#D4E5EC",
+        "#EBCAC5",
+        "#5999B5",
+        "#89A5B6"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 386,
+      "cites": 6,
+      "matched_keywords": [
+        "sensing"
+      ],
+      "matched_facets": [
+        "hero-disc-energy-env-pat-pipeline"
+      ],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Space-based remote sensing now allows detection and monitoring of large, concentrated methane sources worldwide. However, independent evaluation of…"
+    },
+    {
+      "id": "nature-2026-pmc13736667-fig2",
+      "doc": 8287,
+      "title": "Multimodal X-ray imaging reveals hierarchical fibre mechanics",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-11-04",
+      "tier": "flagship",
+      "section": "results",
+      "figure": "Fig. 2",
+      "pattern": "imaging-characterization",
+      "pattern_cn": "成像表征图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41586-026-11148-5",
+      "doi_url": "https://doi.org/10.1038/s41586-026-11148-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13736667-fig2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11148-5/MediaObjects/41586_2026_11148_Fig2_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11148-5/MediaObjects/41586_2026_11148_Fig2_HTML.png",
+      "palette_hex": [
+        "#484848",
+        "#271B42",
+        "#9DA1BE",
+        "#F1EBDC",
+        "#7A7A7A"
+      ],
+      "color_families": [
+        "blue-teal",
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 454,
+      "cites": 4,
+      "matched_keywords": [
+        "multimodal"
+      ],
+      "matched_facets": [],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴剖面与平面视图并置、色标与空间坐标对齐的排版；多模态输入的对齐与融合节点画法可对标多源数据融合。",
+      "caption_excerpt": "TomoSAXS reconstruction and fibre-based DVC.a, Complete fibre tracing for an IVD sample, with fibres coloured by orientation and one SAXS beam path rendered…"
+    },
+    {
+      "id": "nature-2026-pmc12893917",
+      "doc": 1406,
+      "title": "Multimodal learning with next-token prediction for large multimodal models",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-01-28",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-025-10041-x",
+      "doi_url": "https://doi.org/10.1038/s41586-025-10041-x",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc12893917",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-10041-x/MediaObjects/41586_2025_10041_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-10041-x/MediaObjects/41586_2025_10041_Fig1_HTML.png",
+      "palette_hex": [
+        "#E3F0DB",
+        "#B7B7B7",
+        "#676766",
+        "#989796",
+        "#494847"
+      ],
+      "color_families": [
+        "green-emerald",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 465,
+      "cites": 90,
+      "matched_keywords": [
+        "multimodal"
+      ],
+      "matched_facets": [
+        "hero-disc-ai-comp-pat-pipeline"
+      ],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名；多模态输入的对齐与融合节点画法可对标多源数据融合。",
+      "caption_excerpt": "Developing a unified algorithm that can learn from and generate across modalities such as text, images and video has been a fundamental challenge in…"
+    },
+    {
+      "id": "nature-2025-pmc12350177",
+      "doc": 2077,
+      "title": "Calving-driven fjord dynamics resolved by seafloor fibre sensing",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-08-13",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "mechanism",
+      "pattern_cn": "机制图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-09347-7",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09347-7",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12350177",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09347-7/MediaObjects/41586_2025_9347_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09347-7/MediaObjects/41586_2025_9347_Fig1_HTML.png",
+      "palette_hex": [
+        "#777775",
+        "#B7B9B9",
+        "#4682B4",
+        "#4A536B",
+        "#373516"
+      ],
+      "color_families": [
+        "blue-teal",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 303,
+      "cites": 37,
+      "matched_keywords": [
+        "sensing"
+      ],
+      "matched_facets": [],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴机制示意与定量曲线同版，物理过程和结果互相印证。",
+      "caption_excerpt": "Interactions between melting ice and a warming ocean drive the present-day retreat of tidewater glaciers of Greenland1-3, with consequences for both sea level…"
+    },
+    {
+      "id": "nature-2025-pmc12611785",
+      "doc": 1725,
+      "title": "Global satellite survey reveals uncertainty in landfill methane emissions",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-11-05",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "inter-soc",
+      "doi": "10.1038/s41586-025-09683-8",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09683-8",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12611785",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09683-8/MediaObjects/41586_2025_9683_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09683-8/MediaObjects/41586_2025_9683_Fig1_HTML.png",
+      "palette_hex": [
+        "#6B4B99",
+        "#686648",
+        "#968767",
+        "#5576B7",
+        "#BAB9B8"
+      ],
+      "color_families": [
+        "blue-teal",
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 661,
+      "cites": 68,
+      "matched_keywords": [
+        "uncertainty"
+      ],
+      "matched_facets": [],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；不确定性用区间或透明度表达，避免只报单点估计。",
+      "caption_excerpt": "Methane is a potent but short-lived greenhouse gas and rapid reductions of its anthropogenic emissions could help decrease near-term warming1. Solid waste…"
+    },
+    {
+      "id": "nature-2025-pmc12043517",
+      "doc": 2541,
+      "title": "The distribution of subsurface microplastics in the ocean",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-04-30",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-08818-1",
+      "doi_url": "https://doi.org/10.1038/s41586-025-08818-1",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12043517",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-08818-1/MediaObjects/41586_2025_8818_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-08818-1/MediaObjects/41586_2025_8818_Fig1_HTML.png",
+      "palette_hex": [
+        "#B8B8B8",
+        "#F7E4DA",
+        "#999898",
+        "#D8AA97",
+        "#D9F4FD"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 627,
+      "cites": 407,
+      "matched_keywords": [
+        "subsurface"
+      ],
+      "matched_facets": [],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Marine plastic pollution is a global issue, with microplastics (1 µm-5 mm) dominating the measured plastic count1,2. Although microplastics can be found…"
+    },
+    {
+      "id": "nature-2024-pmc11541218",
+      "doc": 3378,
+      "title": "A broadband hyperspectral image sensor with high spatio-temporal resolution",
+      "journal": "Nature",
+      "year": 2024,
+      "date": "2024-11-06",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41586-024-08109-1",
+      "doi_url": "https://doi.org/10.1038/s41586-024-08109-1",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2024-pmc11541218",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08109-1/MediaObjects/41586_2024_8109_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-08109-1/MediaObjects/41586_2024_8109_Fig1_HTML.png",
+      "palette_hex": [
+        "#B8B7B7",
+        "#484847",
+        "#989697",
+        "#676767",
+        "#C9D9E6"
+      ],
+      "color_families": [
+        "blue-teal",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 782,
+      "cites": 341,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-phys-eng-pat-pipeline"
+      ],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Hyperspectral imaging provides high-dimensional spatial-temporal-spectral information showing intrinsic matter characteristics1-5. Here we report an on-chip…"
+    },
+    {
+      "id": "science-advances-2024-pmc10798552",
+      "doc": 8249,
+      "title": "Coherently parallel fiber-optic distributed acoustic sensing using dual Kerr soliton microcombs",
+      "journal": "Sci Adv",
+      "year": 2024,
+      "date": "2024-01-19",
+      "tier": "oa-series",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "phys-eng",
+      "doi": "10.1126/sciadv.adf8666",
+      "doi_url": "https://doi.org/10.1126/sciadv.adf8666",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=science-advances-2024-pmc10798552",
+      "image_hd": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10798552.1/sciadv.adf8666-f1.jpg",
+      "image_preview": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10798552.1/sciadv.adf8666-f1.jpg",
+      "palette_hex": [
+        "#F2D7D4",
+        "#B8B8B7",
+        "#6A95B4",
+        "#354449",
+        "#998775"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "neutral-contrast"
+      ],
+      "width": 796,
+      "height": 565,
+      "cites": 120,
+      "matched_keywords": [
+        "seismic"
+      ],
+      "matched_facets": [],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Fiber-optic distributed acoustic sensing (DAS) has proven to be a revolutionary technology for the detection of seismic and acoustic waves with ultralarge…"
+    },
+    {
+      "id": "science-advances-2024-pmc11641016",
+      "doc": 8056,
+      "title": "Model predictions of global geologic hydrogen resources",
+      "journal": "Sci Adv",
+      "year": 2024,
+      "date": "2024-12-13",
+      "tier": "oa-series",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1126/sciadv.ado0955",
+      "doi_url": "https://doi.org/10.1126/sciadv.ado0955",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=science-advances-2024-pmc11641016",
+      "image_hd": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11641016.1/sciadv.ado0955-f1.jpg",
+      "image_preview": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11641016.1/sciadv.ado0955-f1.jpg",
+      "palette_hex": [
+        "#6768AB",
+        "#656364",
+        "#4ABCE1",
+        "#D8E6ED",
+        "#98B7C7"
+      ],
+      "color_families": [
+        "blue-teal"
+      ],
+      "width": 700,
+      "height": 661,
+      "cites": 172,
+      "matched_keywords": [
+        "subsurface"
+      ],
+      "matched_facets": [],
+      "tech_line": "A",
+      "tech_line_cn": "多源地球物理数据融合",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Geologic hydrogen could be a low-carbon primary energy resource; however, the magnitude of Earth's subsurface endowment has not yet been assessed. Knowledge…"
+    },
+    {
+      "id": "nature-2026-pmc13372697",
+      "doc": 678,
+      "title": "Anatomy of a seafloor spreading event captured by in situ seismogeodesy",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-07-08",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10785-0",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10785-0",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13372697",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10785-0/MediaObjects/41586_2026_10785_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10785-0/MediaObjects/41586_2026_10785_Fig1_HTML.png",
+      "palette_hex": [
+        "#C7E9C7",
+        "#A6D8E8",
+        "#A6C9B7",
+        "#69C7F5",
+        "#E6D797"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 997,
+      "cites": 4,
+      "matched_keywords": [
+        "geological"
+      ],
+      "matched_facets": [
+        "hero-disc-energy-env-pat-multipanel"
+      ],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Over geological time, the growth of the ocean floor involves magmatic and tectonic extension1 at mid-ocean ridges (MORs). Because seismogeodetic monitoring of…"
+    },
+    {
+      "id": "nature-2026-pmc13372697-fig2",
+      "doc": 9139,
+      "title": "Anatomy of a seafloor spreading event captured by in situ seismogeodesy",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-07-08",
+      "tier": "flagship",
+      "section": "results",
+      "figure": "Fig. 2",
+      "pattern": "quantitative-benchmark",
+      "pattern_cn": "定量基准图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10785-0",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10785-0",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13372697-fig2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10785-0/MediaObjects/41586_2026_10785_Fig2_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10785-0/MediaObjects/41586_2026_10785_Fig2_HTML.png",
+      "palette_hex": [
+        "#DBEAF4",
+        "#BABABA",
+        "#F9E7C8",
+        "#73BAA4",
+        "#9B9B94"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 922,
+      "cites": 4,
+      "matched_keywords": [
+        "seismic"
+      ],
+      "matched_facets": [
+        "results-disc-energy-env-pat-quantitative-benchmark"
+      ],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴多方法同图对比与误差带呈现，指标轴和图例位置可直接迁移到反演精度对比。",
+      "caption_excerpt": "Initial sequence of seismic events and vertical displacements of the valley floor.a, Sequence of events in the axial valley interpreted as the result of dyke…"
+    },
+    {
+      "id": "nature-2026-pmc13082451",
+      "doc": 1255,
+      "title": "Merlin: a computed tomography vision-language foundation model and dataset",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-03-04",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "characterization",
+      "pattern_cn": "表征图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-026-10181-8",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10181-8",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13082451",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10181-8/MediaObjects/41586_2026_10181_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10181-8/MediaObjects/41586_2026_10181_Fig1_HTML.png",
+      "palette_hex": [
+        "#575757",
+        "#B9B9B9",
+        "#767676",
+        "#979898",
+        "#F87D00"
+      ],
+      "color_families": [
+        "amber-gold",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 377,
+      "cites": 290,
+      "matched_keywords": [
+        "tomography"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴三维体渲染与切片组合，适合地质体和异常体展示；层析成像的切片排布可对标三维反演结果展示。",
+      "caption_excerpt": "Over 85 million computed tomography (CT) scans are performed annually in the US, of which approximately one quarter focus on the abdomen. Given the current…"
+    },
+    {
+      "id": "nature-2026-pmc13518231-fig2",
+      "doc": 8760,
+      "title": "Tidal tomography reveals a thermal anomaly beneath Mars’s crustal dichotomy",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-08-26",
+      "tier": "flagship",
+      "section": "results",
+      "figure": "Fig. 2",
+      "pattern": "imaging-characterization",
+      "pattern_cn": "成像表征图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10893-x",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10893-x",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13518231-fig2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10893-x/MediaObjects/41586_2026_10893_Fig2_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10893-x/MediaObjects/41586_2026_10893_Fig2_HTML.png",
+      "palette_hex": [
+        "#8AA5A7",
+        "#B9B9B9",
+        "#C9D9E2",
+        "#FCD6D6",
+        "#78446A"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "purple-violet"
+      ],
+      "width": 685,
+      "height": 375,
+      "cites": 0,
+      "matched_keywords": [
+        "tomography",
+        "mantle"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴剖面与平面视图并置、色标与空间坐标对齐的排版；层析成像的切片排布可对标三维反演结果展示。",
+      "caption_excerpt": "Tidal tomography of the Martian mantle.a-c, Histograms of inverted coefficient values that describe internal hemispheric (degree-1) variations in shear…"
+    },
+    {
+      "id": "nature-2026-pmc13518231",
+      "doc": 464,
+      "title": "Tidal tomography reveals a thermal anomaly beneath Mars’s crustal dichotomy",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-08-26",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "characterization",
+      "pattern_cn": "表征图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10893-x",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10893-x",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13518231",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10893-x/MediaObjects/41586_2026_10893_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10893-x/MediaObjects/41586_2026_10893_Fig1_HTML.png",
+      "palette_hex": [
+        "#B8B8B8",
+        "#86C68B",
+        "#B9D3E5",
+        "#724C08",
+        "#9D2B01"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 319,
+      "cites": 0,
+      "matched_keywords": [
+        "tomography"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴三维体渲染与切片组合，适合地质体和异常体展示；层析成像的切片排布可对标三维反演结果展示。",
+      "caption_excerpt": "Mars undergoes seasonal tidal forcing as a result of its eccentric orbit and the tilt of its rotation axis relative to the Sun1. Response to this forcing…"
+    },
+    {
+      "id": "nature-2026-pmc13600935",
+      "doc": 462,
+      "title": "Video reconstruction of variable VLBI observations with neural fields",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-08-26",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41586-026-10988-5",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10988-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13600935",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10988-5/MediaObjects/41586_2026_10988_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10988-5/MediaObjects/41586_2026_10988_Fig1_HTML.png",
+      "palette_hex": [
+        "#270102",
+        "#570402",
+        "#871600",
+        "#5A5A5A",
+        "#B53802"
+      ],
+      "color_families": [
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 687,
+      "cites": 1,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-phys-eng-pat-pipeline"
+      ],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Supermassive black hole accretion and the ejection of collimated, relativistic jets of plasma are intrinsically dynamic processes shaped by large-scale…"
+    },
+    {
+      "id": "nature-2025-10-1038-s41586-024-08322-y",
+      "doc": 3091,
+      "title": "Global 3D model of mantle attenuation using seismic normal modes",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-01-22",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-024-08322-y",
+      "doi_url": "https://doi.org/10.1038/s41586-024-08322-y",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-10-1038-s41586-024-08322-y",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08322-y/MediaObjects/41586_2024_8322_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-08322-y/MediaObjects/41586_2024_8322_Fig1_HTML.png",
+      "palette_hex": [
+        "#B7B7B7",
+        "#C7E7D7",
+        "#F8A839",
+        "#E9D597",
+        "#C9B378"
+      ],
+      "color_families": [
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 436,
+      "cites": 33,
+      "matched_keywords": [
+        "seismic",
+        "mantle"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；波形或剖面图的色标范围与标注方式可对标地震成像图。",
+      "caption_excerpt": "Seismic tomographic models based solely on wave velocities have limited ability to distinguish between a thermal or compositional origin for Earth’s 3D…"
+    },
+    {
+      "id": "nature-2025-10-1038-s41586-025-09625-4",
+      "doc": 1779,
+      "title": "Magnetotelluric evidence for a melt-rich magmatic reservoir beneath Mayotte",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-10-29",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-09625-4",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09625-4",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-10-1038-s41586-025-09625-4",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09625-4/MediaObjects/41586_2025_9625_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09625-4/MediaObjects/41586_2025_9625_Fig1_HTML.png",
+      "palette_hex": [
+        "#7586CA",
+        "#B7C5D7",
+        "#88B2CB",
+        "#D6E6BA",
+        "#A7A7A7"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald"
+      ],
+      "width": 685,
+      "height": 484,
+      "cites": 8,
+      "matched_keywords": [
+        "reservoir"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": ""
+    },
+    {
+      "id": "nature-2025-pmc12408336",
+      "doc": 1986,
+      "title": "Seismic detection of a 600-km solid inner core in Mars",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-09-03",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-09361-9",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09361-9",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12408336",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09361-9/MediaObjects/41586_2025_9361_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09361-9/MediaObjects/41586_2025_9361_Fig1_HTML.png",
+      "palette_hex": [
+        "#A5A5A5",
+        "#888888",
+        "#696969",
+        "#C7C8FD",
+        "#D8F5FE"
+      ],
+      "color_families": [
+        "blue-teal",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 772,
+      "cites": 65,
+      "matched_keywords": [
+        "seismic"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；波形或剖面图的色标范围与标注方式可对标地震成像图。",
+      "caption_excerpt": "For rocky planets, the presence of a solid inner core has notable implications on the composition and thermal evolution of the core and on the magnetic…"
+    },
+    {
+      "id": "nature-2025-pmc12003162",
+      "doc": 2684,
+      "title": "Seismic imaging of a basaltic Lesser Antilles slab from ancient tectonics",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-04-09",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-08754-0",
+      "doi_url": "https://doi.org/10.1038/s41586-025-08754-0",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12003162",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-08754-0/MediaObjects/41586_2025_8754_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-08754-0/MediaObjects/41586_2025_8754_Fig1_HTML.png",
+      "palette_hex": [
+        "#044B75",
+        "#07739A",
+        "#B7B6B7",
+        "#75D2A8",
+        "#3797B8"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald"
+      ],
+      "width": 685,
+      "height": 618,
+      "cites": 9,
+      "matched_keywords": [
+        "seismic",
+        "mantle"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；波形或剖面图的色标范围与标注方式可对标地震成像图。",
+      "caption_excerpt": "At subduction zones, lithospheric material descends through the upper mantle to the mantle transition zone (MTZ), where it may continue to sink into the lower…"
+    },
+    {
+      "id": "nature-2024-10-1038-s41586-024-07518-6",
+      "doc": 4015,
+      "title": "Fault-network geometry influences earthquake frictional behaviour",
+      "journal": "Nature",
+      "year": 2024,
+      "date": "2024-06-05",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-024-07518-6",
+      "doi_url": "https://doi.org/10.1038/s41586-024-07518-6",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2024-10-1038-s41586-024-07518-6",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07518-6/MediaObjects/41586_2024_7518_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-07518-6/MediaObjects/41586_2024_7518_Fig1_HTML.png",
+      "palette_hex": [
+        "#797979",
+        "#969797",
+        "#B6B7B7",
+        "#FB6604",
+        "#E6C7A9"
+      ],
+      "color_families": [
+        "amber-gold",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 273,
+      "cites": 88,
+      "matched_keywords": [
+        "fault"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；节点与边的高亮方式可对标图结构地质模型更新。",
+      "caption_excerpt": ""
+    },
+    {
+      "id": "nature-2024-10-1038-s41586-024-07615-6",
+      "doc": 3785,
+      "title": "High-performance 4-nm-resolution X-ray tomography using burst ptychography",
+      "journal": "Nature",
+      "year": 2024,
+      "date": "2024-07-31",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "characterization",
+      "pattern_cn": "表征图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41586-024-07615-6",
+      "doi_url": "https://doi.org/10.1038/s41586-024-07615-6",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2024-10-1038-s41586-024-07615-6",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07615-6/MediaObjects/41586_2024_7615_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-07615-6/MediaObjects/41586_2024_7615_Fig1_HTML.png",
+      "palette_hex": [
+        "#FEF4D5",
+        "#030026",
+        "#B6B6B6",
+        "#160065",
+        "#755643"
+      ],
+      "color_families": [
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 390,
+      "cites": 174,
+      "matched_keywords": [
+        "tomography"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴三维体渲染与切片组合，适合地质体和异常体展示；层析成像的切片排布可对标三维反演结果展示。",
+      "caption_excerpt": ""
+    },
+    {
+      "id": "nature-2024-pmc11236701",
+      "doc": 3987,
+      "title": "Inner core backtracking by seismic waveform change reversals",
+      "journal": "Nature",
+      "year": 2024,
+      "date": "2024-06-12",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-024-07536-4",
+      "doi_url": "https://doi.org/10.1038/s41586-024-07536-4",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2024-pmc11236701",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07536-4/MediaObjects/41586_2024_7536_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-07536-4/MediaObjects/41586_2024_7536_Fig1_HTML.png",
+      "palette_hex": [
+        "#B7B7B7",
+        "#9A9A9A",
+        "#FBE4E2",
+        "#C8E9D7",
+        "#E2C5AA"
+      ],
+      "color_families": [
+        "red-coral",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 497,
+      "cites": 41,
+      "matched_keywords": [
+        "seismic",
+        "waveform"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；波形或剖面图的色标范围与标注方式可对标地震成像图。",
+      "caption_excerpt": "The solid inner core, suspended within the liquid outer core and anchored by gravity, has been inferred to rotate relative to the surface of Earth or change…"
+    },
+    {
+      "id": "nature-2024-pmc11023936",
+      "doc": 4239,
+      "title": "Seismological evidence for a multifault network at the subduction interface",
+      "journal": "Nature",
+      "year": 2024,
+      "date": "2024-04-17",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "characterization",
+      "pattern_cn": "表征图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-024-07245-y",
+      "doi_url": "https://doi.org/10.1038/s41586-024-07245-y",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2024-pmc11023936",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07245-y/MediaObjects/41586_2024_7245_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-07245-y/MediaObjects/41586_2024_7245_Fig1_HTML.png",
+      "palette_hex": [
+        "#B7B8B9",
+        "#989999",
+        "#767776",
+        "#575857",
+        "#2B489D"
+      ],
+      "color_families": [
+        "blue-teal",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 420,
+      "cites": 43,
+      "matched_keywords": [
+        "seismic",
+        "geological"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴三维体渲染与切片组合，适合地质体和异常体展示；节点与边的高亮方式可对标图结构地质模型更新。",
+      "caption_excerpt": "Subduction zones generate the largest earthquakes on Earth, yet their detailed structure, and its influence on seismic and aseismic slip, remains poorly…"
+    },
+    {
+      "id": "nature-geoscience-2026-pmc13739749",
+      "doc": 5506,
+      "title": "Experimental constraints on a long-lived magma layer at the Martian core-mantle boundary",
+      "journal": "Nat Geosci",
+      "year": 2026,
+      "date": "2026-09-18",
+      "tier": "subjournal",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41561-026-02104-z",
+      "doi_url": "https://doi.org/10.1038/s41561-026-02104-z",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-geoscience-2026-pmc13739749",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41561-026-02104-z/MediaObjects/41561_2026_2104_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41561-026-02104-z/MediaObjects/41561_2026_2104_Fig1_HTML.png",
+      "palette_hex": [
+        "#68696B",
+        "#D7E7F2",
+        "#F9C8C7",
+        "#999899",
+        "#B7B6B6"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 773,
+      "cites": 1,
+      "matched_keywords": [
+        "seismic"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Geophysical observations from the InSight mission suggest anomalously low seismic velocities near the Martian core-mantle boundary, possibly indicating a…"
+    },
+    {
+      "id": "nature-geoscience-2026-pmc13739749-fig2",
+      "doc": 11527,
+      "title": "Experimental constraints on a long-lived magma layer at the Martian core-mantle boundary",
+      "journal": "Nat Geosci",
+      "year": 2026,
+      "date": "2026-09-18",
+      "tier": "subjournal",
+      "section": "results",
+      "figure": "Fig. 2",
+      "pattern": "quantitative-benchmark",
+      "pattern_cn": "定量基准图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41561-026-02104-z",
+      "doi_url": "https://doi.org/10.1038/s41561-026-02104-z",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-geoscience-2026-pmc13739749-fig2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41561-026-02104-z/MediaObjects/41561_2026_2104_Fig2_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41561-026-02104-z/MediaObjects/41561_2026_2104_Fig2_HTML.png",
+      "palette_hex": [
+        "#FAEBD8",
+        "#B7B8B8",
+        "#F8C6BA",
+        "#DA6458",
+        "#C92417"
+      ],
+      "color_families": [
+        "red-coral",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 597,
+      "cites": 1,
+      "matched_keywords": [
+        "seismic"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴多方法同图对比与误差带呈现，指标轴和图例位置可直接迁移到反演精度对比。",
+      "caption_excerpt": "Experimental ultrasonic velocities and melt textures at Martian lowermost-mantle conditions compared with InSight-derived seismic profiles.Left:…"
+    },
+    {
+      "id": "science-advances-2026-pmc13787505",
+      "doc": 7664,
+      "title": "Geophysics-informed hydrologic modeling reveals contrasting regolith and bedrock responses of headwater catchments to warming",
+      "journal": "Sci Adv",
+      "year": 2026,
+      "date": "2026-11-20",
+      "tier": "oa-series",
+      "section": "hero",
+      "figure": "Fig. 1.",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "energy-env",
+      "doi": "10.1126/sciadv.aeh0536",
+      "doi_url": "https://doi.org/10.1126/sciadv.aeh0536",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=science-advances-2026-pmc13787505",
+      "image_hd": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13787505.1/sciadv.aeh0536-f1.webp",
+      "image_preview": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13787505.1/sciadv.aeh0536-f1.webp",
+      "palette_hex": [
+        "#B7B7B8",
+        "#979797",
+        "#767879",
+        "#B6E9FC",
+        "#B7B677"
+      ],
+      "color_families": [
+        "blue-teal",
+        "amber-gold",
+        "neutral-contrast"
+      ],
+      "width": 1600,
+      "height": 1246,
+      "cites": 0,
+      "matched_keywords": [
+        "seismic"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Geophysics-informed framework for resolving streamflow sources in a headwater catchment.(A) Map of the Treeline headwater catchment within the Dry Creek…"
+    },
+    {
+      "id": "nature-astronomy-2026-10-1038-s41550-026-02907-5",
+      "doc": 6189,
+      "title": "Seismic evidence for a melt-depleted lower crust and transcrustal magmatism on Mars",
+      "journal": "Nat Astron",
+      "year": 2026,
+      "date": "2026-06-26",
+      "tier": "subjournal",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41550-026-02907-5",
+      "doi_url": "https://doi.org/10.1038/s41550-026-02907-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-astronomy-2026-10-1038-s41550-026-02907-5",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41550-026-02907-5/MediaObjects/41550_2026_2907_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41550-026-02907-5/MediaObjects/41550_2026_2907_Fig1_HTML.png",
+      "palette_hex": [
+        "#BC6427",
+        "#ED723A",
+        "#82B471",
+        "#DDA399",
+        "#E0C6BC"
+      ],
+      "color_families": [
+        "red-coral",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 413,
+      "cites": 1,
+      "matched_keywords": [
+        "seismic",
+        "crust"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；波形或剖面图的色标范围与标注方式可对标地震成像图。",
+      "caption_excerpt": "The crust of Mars preserves a record of early planetary evolution in the absence of plate tectonics, offering crucial insights into the development of…"
+    },
+    {
+      "id": "science-advances-2026-pmc13781099",
+      "doc": 7689,
+      "title": "Small and large earthquakes driven by inelastic deformation in weak fault zones",
+      "journal": "Sci Adv",
+      "year": 2026,
+      "date": "2026-11-18",
+      "tier": "oa-series",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1126/sciadv.aef7106",
+      "doi_url": "https://doi.org/10.1126/sciadv.aef7106",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=science-advances-2026-pmc13781099",
+      "image_hd": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13781099.1/sciadv.aef7106-f1.webp",
+      "image_preview": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13781099.1/sciadv.aef7106-f1.webp",
+      "palette_hex": [
+        "#C49A69",
+        "#FD0001",
+        "#484834",
+        "#989898",
+        "#787B79"
+      ],
+      "color_families": [
+        "red-coral",
+        "amber-gold",
+        "neutral-contrast"
+      ],
+      "width": 1600,
+      "height": 680,
+      "cites": 0,
+      "matched_keywords": [
+        "fault"
+      ],
+      "matched_facets": [],
+      "tech_line": "B",
+      "tech_line_cn": "三维地震与瞬变电磁联合反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Earthquakes manifest across a wide range of magnitudes, corresponding to a diversity of rupture sizes and amounts of slip. Classical earthquake models…"
+    },
+    {
+      "id": "nature-2026-pmc13686947",
+      "doc": 187,
+      "title": "Advancing subseasonal forecasting with machine learning",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-10-14",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-026-11126-x",
+      "doi_url": "https://doi.org/10.1038/s41586-026-11126-x",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13686947",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11126-x/MediaObjects/41586_2026_11126_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11126-x/MediaObjects/41586_2026_11126_Fig1_HTML.png",
+      "palette_hex": [
+        "#550198",
+        "#FAFA01",
+        "#D75867",
+        "#F8A635",
+        "#CBE5C6"
+      ],
+      "color_families": [
+        "red-coral",
+        "green-emerald",
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 618,
+      "cites": 5,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-ai-comp-pat-pipeline"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Decision-makers rely on weather forecasts to plant crops, manage wildfires, allocate water and energy and prepare for weather extremes1-3. Today, such…"
+    },
+    {
+      "id": "nature-2026-pmc13686947-fig4",
+      "doc": 8355,
+      "title": "Advancing subseasonal forecasting with machine learning",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-10-14",
+      "tier": "flagship",
+      "section": "results",
+      "figure": "Fig. 4",
+      "pattern": "quantitative-benchmark",
+      "pattern_cn": "定量基准图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-026-11126-x",
+      "doi_url": "https://doi.org/10.1038/s41586-026-11126-x",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13686947-fig4",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11126-x/MediaObjects/41586_2026_11126_Fig4_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11126-x/MediaObjects/41586_2026_11126_Fig4_HTML.png",
+      "palette_hex": [
+        "#B7B7B7",
+        "#979697",
+        "#4C96C6",
+        "#6B68B8",
+        "#9A585B"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 421,
+      "cites": 5,
+      "matched_keywords": [],
+      "matched_facets": [
+        "results-disc-ai-comp-pat-quantitative-benchmark"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴多方法同图对比与误差带呈现，指标轴和图例位置可直接迁移到反演精度对比。",
+      "caption_excerpt": "AI Weather Quest real-time global forecast skill.MicroDuet, an ensemble of PBC-ECMWF and PBC-POET, did best in the 2025 September-October-November AI Weather…"
+    },
+    {
+      "id": "nature-2026-pmc13538056",
+      "doc": 392,
+      "title": "Explainable deep learning improves human mental models of self-driving cars",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-09-02",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-026-10950-5",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10950-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13538056",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10950-5/MediaObjects/41586_2026_10950_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10950-5/MediaObjects/41586_2026_10950_Fig1_HTML.png",
+      "palette_hex": [
+        "#A5C9EB",
+        "#E0ECF8",
+        "#BABABA",
+        "#8BA9C5",
+        "#979589"
+      ],
+      "color_families": [
+        "blue-teal"
+      ],
+      "width": 685,
+      "height": 509,
+      "cites": 9,
+      "matched_keywords": [
+        "deep learning"
+      ],
+      "matched_facets": [
+        "hero-disc-ai-comp-pat-pipeline"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Self-driving cars increasingly rely on deep neural networks to achieve human-like driving1-3. The opacity of these black-box planners makes it challenging to…"
+    },
+    {
+      "id": "nature-2026-pmc13581599",
+      "doc": 526,
+      "title": "Operational tropical cyclone forecasting with AI",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-08-06",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10953-2",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10953-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13581599",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10953-2/MediaObjects/41586_2026_10953_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10953-2/MediaObjects/41586_2026_10953_Fig1_HTML.png",
+      "palette_hex": [
+        "#FEE9A8",
+        "#B7B7B7",
+        "#C6D9E5",
+        "#FDB54C",
+        "#E5AA89"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 604,
+      "cites": 20,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-energy-env-pat-multipanel"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Tropical cyclones are among the most dangerous and costly weather phenomena, but forecasting them remains challenging. Here we introduce WeatherNext Cyclones…"
+    },
+    {
+      "id": "nature-2026-pmc13581599-fig3",
+      "doc": 8886,
+      "title": "Operational tropical cyclone forecasting with AI",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-08-06",
+      "tier": "flagship",
+      "section": "results",
+      "figure": "Fig. 3",
+      "pattern": "quantitative-benchmark",
+      "pattern_cn": "定量基准图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10953-2",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10953-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13581599-fig3",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10953-2/MediaObjects/41586_2026_10953_Fig3_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10953-2/MediaObjects/41586_2026_10953_Fig3_HTML.png",
+      "palette_hex": [
+        "#D7E8F2",
+        "#B8B8B8",
+        "#E8E4C5",
+        "#A985BC",
+        "#8D518C"
+      ],
+      "color_families": [
+        "blue-teal",
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 401,
+      "cites": 20,
+      "matched_keywords": [],
+      "matched_facets": [
+        "results-disc-energy-env-pat-quantitative-benchmark"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴多方法同图对比与误差带呈现，指标轴和图例位置可直接迁移到反演精度对比。",
+      "caption_excerpt": "WN-C produces skilful and well-calibrated ensembles of cyclone track and intensity.Errors evaluated against IBTrACS best tracks2,3. Baseline data were…"
+    },
+    {
+      "id": "nature-2025-pmc11711098",
+      "doc": 3139,
+      "title": "Accurate predictions on small data with a tabular foundation model",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-01-08",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-024-08328-6",
+      "doi_url": "https://doi.org/10.1038/s41586-024-08328-6",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc11711098",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08328-6/MediaObjects/41586_2024_8328_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-08328-6/MediaObjects/41586_2024_8328_Fig1_HTML.png",
+      "palette_hex": [
+        "#7BAFCD",
+        "#FF9263",
+        "#D5E0EF",
+        "#DFEEE8"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "green-emerald"
+      ],
+      "width": 685,
+      "height": 365,
+      "cites": 2351,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-ai-comp-pat-pipeline"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Overview of the proposed method.a, The high-level overview of TabPFN pre-training and usage. b, The TabPFN architecture. We train a model to solve more than…"
+    },
+    {
+      "id": "nature-2025-pmc12119340",
+      "doc": 2764,
+      "title": "End-to-end data-driven weather prediction",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-03-20",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-08897-0",
+      "doi_url": "https://doi.org/10.1038/s41586-025-08897-0",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12119340",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-08897-0/MediaObjects/41586_2025_8897_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-08897-0/MediaObjects/41586_2025_8897_Fig1_HTML.png",
+      "palette_hex": [
+        "#4961CB",
+        "#E26A53",
+        "#DAEEFA",
+        "#FFF5B4",
+        "#FFECEC"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 659,
+      "cites": 304,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-energy-env-pat-pipeline"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Weather prediction is critical for a range of human activities, including transportation, agriculture and industry, as well as for the safety of the general…"
+    },
+    {
+      "id": "nature-2025-pmc11882463",
+      "doc": 2843,
+      "title": "Real-time inference for binary neutron star mergers using machine learning",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-03-05",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41586-025-08593-z",
+      "doi_url": "https://doi.org/10.1038/s41586-025-08593-z",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc11882463",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-08593-z/MediaObjects/41586_2025_8593_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-08593-z/MediaObjects/41586_2025_8593_Fig1_HTML.png",
+      "palette_hex": [
+        "#B4D4D4",
+        "#A6A7A7",
+        "#7AB4B4",
+        "#E6C5A7",
+        "#F9E7D6"
+      ],
+      "color_families": [
+        "blue-teal",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 696,
+      "cites": 117,
+      "matched_keywords": [
+        "electromagnetic"
+      ],
+      "matched_facets": [
+        "hero-disc-phys-eng-pat-pipeline"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Mergers of binary neutron stars emit signals in both the gravitational-wave (GW) and electromagnetic spectra. Famously, the 2017 multi-messenger observation…"
+    },
+    {
+      "id": "nature-2025-pmc12310536",
+      "doc": 2580,
+      "title": "Whole-body physics simulation of fruit fly locomotion",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-04-23",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41586-025-09029-4",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09029-4",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12310536",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09029-4/MediaObjects/41586_2025_9029_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09029-4/MediaObjects/41586_2025_9029_Fig1_HTML.png",
+      "palette_hex": [
+        "#3A5876",
+        "#172737",
+        "#474748",
+        "#547BA5",
+        "#3A57FA"
+      ],
+      "color_families": [
+        "blue-teal"
+      ],
+      "width": 685,
+      "height": 551,
+      "cites": 107,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-phys-eng-pat-pipeline"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "The body of an animal influences how its nervous system generates behaviour1. Accurately modelling the neural control of sensorimotor behaviour requires an…"
+    },
+    {
+      "id": "nature-2024-pmc11186750",
+      "doc": 3942,
+      "title": "Detecting hallucinations in large language models using semantic entropy",
+      "journal": "Nature",
+      "year": 2024,
+      "date": "2024-06-19",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-024-07421-0",
+      "doi_url": "https://doi.org/10.1038/s41586-024-07421-0",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2024-pmc11186750",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07421-0/MediaObjects/41586_2024_7421_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-07421-0/MediaObjects/41586_2024_7421_Fig1_HTML.png",
+      "palette_hex": [
+        "#E0F4FB",
+        "#657CAE",
+        "#686869",
+        "#454646",
+        "#969998"
+      ],
+      "color_families": [
+        "blue-teal",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 656,
+      "cites": 2642,
+      "matched_keywords": [
+        "uncertainty"
+      ],
+      "matched_facets": [
+        "hero-disc-ai-comp-pat-pipeline"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Overview of semantic entropy and confabulation detection.a, Naive entropy-based uncertainty measures variation in the exact answers, treating ‘Paris’, ‘It’s…"
+    },
+    {
+      "id": "nature-machine-intelligence-2026-pmc13814810-fig3",
+      "doc": 10671,
+      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+      "journal": "Nat Mach Intell",
+      "year": 2026,
+      "date": "2026-11-26",
+      "tier": "subjournal",
+      "section": "results",
+      "figure": "Fig. 3",
+      "pattern": "quantitative-benchmark",
+      "pattern_cn": "定量基准图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s42256-026-01334-5",
+      "doi_url": "https://doi.org/10.1038/s42256-026-01334-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-machine-intelligence-2026-pmc13814810-fig3",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01334-5/MediaObjects/42256_2026_1334_Fig3_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs42256-026-01334-5/MediaObjects/42256_2026_1334_Fig3_HTML.png",
+      "palette_hex": [
+        "#FCEAD6",
+        "#D98476",
+        "#B8B9B9",
+        "#8C2CB7",
+        "#F9AC62"
+      ],
+      "color_families": [
+        "red-coral",
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 428,
+      "cites": 28,
+      "matched_keywords": [],
+      "matched_facets": [
+        "results-disc-ai-comp-pat-quantitative-benchmark"
+      ],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴多方法同图对比与误差带呈现，指标轴和图例位置可直接迁移到反演精度对比；多模态输入的对齐与融合节点画法可对标多源数据融合。",
+      "caption_excerpt": "Comparison between conditional generation and RL.a, Number of DFT-labelled data used for model fine-tuning in the MatInvent workflow and conditional…"
+    },
+    {
+      "id": "nature-machine-intelligence-2026-10-1038-s42256-026-01215-x",
+      "doc": 6563,
+      "title": "Brain-inspired warm-up training with random noise for uncertainty calibration",
+      "journal": "Nat Mach Intell",
+      "year": 2026,
+      "date": "2026-04-09",
+      "tier": "subjournal",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s42256-026-01215-x",
+      "doi_url": "https://doi.org/10.1038/s42256-026-01215-x",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-machine-intelligence-2026-10-1038-s42256-026-01215-x",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-026-01215-x/MediaObjects/42256_2026_1215_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs42256-026-01215-x/MediaObjects/42256_2026_1215_Fig1_HTML.png",
+      "palette_hex": [
+        "#B8B8B8",
+        "#EDB1A3",
+        "#E8D2CA",
+        "#F29577",
+        "#97B7FB"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 718,
+      "cites": 7,
+      "matched_keywords": [
+        "uncertainty"
+      ],
+      "matched_facets": [],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名；不确定性用区间或透明度表达，避免只报单点估计。",
+      "caption_excerpt": "Uncertainty calibration, the alignment of predictive confidence with accuracy, is essential for the reliable deployment of machine learning systems in…"
+    },
+    {
+      "id": "patterns-2026-pmc13494639",
+      "doc": 5973,
+      "title": "Revealing hidden material composition via physics-induced deep learning for precision clinical diagnosis",
+      "journal": "Patterns (N Y)",
+      "year": 2026,
+      "date": "2026-07-28",
+      "tier": "subjournal",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1016/j.patter.2026.101620",
+      "doi_url": "https://doi.org/10.1016/j.patter.2026.101620",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=patterns-2026-pmc13494639",
+      "image_hd": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13494639.1/gr1.webp",
+      "image_preview": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13494639.1/gr1.webp",
+      "palette_hex": [
+        "#DBE9F4",
+        "#B8B8B8",
+        "#D0E6C3",
+        "#A9CAE7",
+        "#4A4A49"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald"
+      ],
+      "width": 1600,
+      "height": 1246,
+      "cites": 0,
+      "matched_keywords": [
+        "tomography"
+      ],
+      "matched_facets": [],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Material-composition information extracted from spectral computed tomography (CT) images facilitates clinical diagnosis by characterizing pathological…"
+    },
+    {
+      "id": "nature-computational-science-2026-pmc13593570-fig4",
+      "doc": 11913,
+      "title": "Robust out-of-distribution prediction of Buchwald-Hartwig reactions",
+      "journal": "Nat Comput Sci",
+      "year": 2026,
+      "date": "2026-08-10",
+      "tier": "subjournal",
+      "section": "results",
+      "figure": "Fig. 4",
+      "pattern": "quantitative-benchmark",
+      "pattern_cn": "定量基准图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s43588-026-01017-6",
+      "doi_url": "https://doi.org/10.1038/s43588-026-01017-6",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-computational-science-2026-pmc13593570-fig4",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43588-026-01017-6/MediaObjects/43588_2026_1017_Fig4_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs43588-026-01017-6/MediaObjects/43588_2026_1017_Fig4_HTML.png",
+      "palette_hex": [
+        "#478888",
+        "#585884",
+        "#99C8AA",
+        "#9787AA",
+        "#6BB485"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald"
+      ],
+      "width": 685,
+      "height": 249,
+      "cites": 9,
+      "matched_keywords": [
+        "uncertainty"
+      ],
+      "matched_facets": [],
+      "tech_line": "C",
+      "tech_line_cn": "物理约束深度学习反演",
+      "layout_notes": "借鉴多方法同图对比与误差带呈现，指标轴和图例位置可直接迁移到反演精度对比。",
+      "caption_excerpt": "Model uncertainty calibration and confidence-binned performance for OOD predictions.a,b, Calibration curves showing the relationship between model confidence…"
+    },
+    {
+      "id": "nature-2026-pmc12916489",
+      "doc": 1390,
+      "title": "Contemporaneous mobile- and stagnant-lid tectonics on the Hadean Earth",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-02-04",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-10066-2",
+      "doi_url": "https://doi.org/10.1038/s41586-025-10066-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc12916489",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-10066-2/MediaObjects/41586_2025_10066_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-10066-2/MediaObjects/41586_2025_10066_Fig1_HTML.png",
+      "palette_hex": [
+        "#FBD699",
+        "#B9B7B8",
+        "#C9D7E7",
+        "#87A5CA",
+        "#FCE9C7"
+      ],
+      "color_families": [
+        "blue-teal",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 884,
+      "cites": 13,
+      "matched_keywords": [
+        "earth"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "The first billion years of Earth history witnessed the emergence of continental magmatism, oceans and life. Yet, the details of how continents formed remain…"
+    },
+    {
+      "id": "nature-2026-pmc13061633",
+      "doc": 1193,
+      "title": "Disequilibrium response to tapping crustal magma reveals storage conditions",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-03-25",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10317-w",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10317-w",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13061633",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10317-w/MediaObjects/41586_2026_10317_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10317-w/MediaObjects/41586_2026_10317_Fig1_HTML.png",
+      "palette_hex": [
+        "#838383",
+        "#676767",
+        "#484848",
+        "#FDD8D7",
+        "#FB955B"
+      ],
+      "color_families": [
+        "red-coral",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 417,
+      "cites": 0,
+      "matched_keywords": [
+        "crust"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "The conditions under which magma accumulates and is stored are fundamental to unravelling the processes of crust formation, planetary differentiation,…"
+    },
+    {
+      "id": "nature-2026-10-1038-s41586-026-11280-2",
+      "doc": 53,
+      "title": "Hadean mantle depletion and 3.95-Gyr subduction implied by North China rocks",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-11-11",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-11280-2",
+      "doi_url": "https://doi.org/10.1038/s41586-026-11280-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-10-1038-s41586-026-11280-2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11280-2/MediaObjects/41586_2026_11280_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11280-2/MediaObjects/41586_2026_11280_Fig1_HTML.png",
+      "palette_hex": [
+        "#A4A4A4",
+        "#575757",
+        "#767676",
+        "#F8D7EA",
+        "#D6F3FB"
+      ],
+      "color_families": [
+        "blue-teal",
+        "purple-violet",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 277,
+      "cites": 2,
+      "matched_keywords": [
+        "earth",
+        "crust",
+        "mantle"
+      ],
+      "matched_facets": [
+        "hero-disc-energy-env-pat-multipanel"
+      ],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "The scarcity of terrestrial rocks older than 3.9 billion years (Ga) has hindered our understanding of Earth’s early evolution, fueling persistent debates on…"
+    },
+    {
+      "id": "nature-2026-pmc13102716",
+      "doc": 1081,
+      "title": "Identifying the topographic signature of early Martian oceans",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-04-15",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10381-2",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10381-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13102716",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10381-2/MediaObjects/41586_2026_10381_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10381-2/MediaObjects/41586_2026_10381_Fig1_HTML.png",
+      "palette_hex": [
+        "#B3B3B3",
+        "#788485",
+        "#FED3D1",
+        "#B4D8DA",
+        "#87C5B8"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 496,
+      "cites": 5,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-energy-env-pat-multipanel"
+      ],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；节点与边的高亮方式可对标图结构地质模型更新。",
+      "caption_excerpt": "Planet-wide interpretations of shorelines suggest that Mars once hosted an early ocean covering one-third of its surface1-9. However, the elevations of these…"
+    },
+    {
+      "id": "nature-2026-pmc12779544",
+      "doc": 1526,
+      "title": "Surface optimization governs the local design of physical networks",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-01-07",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "phys-eng",
+      "doi": "10.1038/s41586-025-09784-4",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09784-4",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc12779544",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09784-4/MediaObjects/41586_2025_9784_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09784-4/MediaObjects/41586_2025_9784_Fig1_HTML.png",
+      "palette_hex": [
+        "#B9B8B8",
+        "#CAD6E4",
+        "#FCF0E4",
+        "#859BB8",
+        "#C99675"
+      ],
+      "color_families": [
+        "blue-teal",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 869,
+      "cites": 16,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-phys-eng-pat-pipeline"
+      ],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名；节点与边的高亮方式可对标图结构地质模型更新。",
+      "caption_excerpt": "The brain's connectome1-3 and the vascular system4 are examples of physical networks whose tangible nature influences their structure, layout and, ultimately,…"
+    },
+    {
+      "id": "nature-2026-pmc13736641",
+      "doc": 93,
+      "title": "The deep Earth origin of the Great Unconformity",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-11-04",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "characterization",
+      "pattern_cn": "表征图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-11156-5",
+      "doi_url": "https://doi.org/10.1038/s41586-026-11156-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13736641",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11156-5/MediaObjects/41586_2026_11156_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11156-5/MediaObjects/41586_2026_11156_Fig1_HTML.png",
+      "palette_hex": [
+        "#FCA7D3",
+        "#FDD891",
+        "#D7E7C3",
+        "#AACDA2",
+        "#8CAC80"
+      ],
+      "color_families": [
+        "green-emerald",
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 731,
+      "cites": 0,
+      "matched_keywords": [
+        "earth"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴三维体渲染与切片组合，适合地质体和异常体展示。",
+      "caption_excerpt": "Definition and inferred spatial distribution of the Great Unconformity.a,b, The Great Unconformity was formed by continental-scale erosion of Precambrian…"
+    },
+    {
+      "id": "nature-2026-pmc13736641-fig2",
+      "doc": 8291,
+      "title": "The deep Earth origin of the Great Unconformity",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-11-04",
+      "tier": "flagship",
+      "section": "results",
+      "figure": "Fig. 2",
+      "pattern": "spatial-system",
+      "pattern_cn": "空间系统图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-11156-5",
+      "doi_url": "https://doi.org/10.1038/s41586-026-11156-5",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13736641-fig2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11156-5/MediaObjects/41586_2026_11156_Fig2_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11156-5/MediaObjects/41586_2026_11156_Fig2_HTML.png",
+      "palette_hex": [
+        "#C9CAFB",
+        "#FAA8A8",
+        "#C37443",
+        "#E8C8C6",
+        "#86B4CA"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 666,
+      "cites": 0,
+      "matched_keywords": [
+        "earth",
+        "mantle"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴剖面与平面视图并置、色标与空间坐标对齐的排版。",
+      "caption_excerpt": "Predicted joint evolution of dynamic topography and mantle temperature.a,b, Dynamic topography at 640 Ma (a) and 440 Ma (b). c,d, Mantle temperature anomaly…"
+    },
+    {
+      "id": "nature-2025-pmc12221984",
+      "doc": 2277,
+      "title": "Carbonate formation and fluctuating habitability on Mars",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-07-02",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "characterization",
+      "pattern_cn": "表征图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-09161-1",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09161-1",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12221984",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09161-1/MediaObjects/41586_2025_9161_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09161-1/MediaObjects/41586_2025_9161_Fig1_HTML.png",
+      "palette_hex": [
+        "#FD0102",
+        "#FED8D7",
+        "#FE4747",
+        "#D7D8FC",
+        "#FD8787"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 802,
+      "cites": 27,
+      "matched_keywords": [
+        "subsurface"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴三维体渲染与切片组合，适合地质体和异常体展示。",
+      "caption_excerpt": "The cause of Mars's loss of surface habitability is unclear, with isotopic data suggesting a 'missing sink' of carbonate1. Past climates with surface and…"
+    },
+    {
+      "id": "nature-2025-10-1038-s41586-025-09697-2",
+      "doc": 1839,
+      "title": "Enzyme specificity prediction using cross-attention graph neural networks",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-10-08",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-025-09697-2",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09697-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-10-1038-s41586-025-09697-2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09697-2/MediaObjects/41586_2025_9697_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09697-2/MediaObjects/41586_2025_9697_Fig1_HTML.png",
+      "palette_hex": [
+        "#D8E6F3",
+        "#B8B8BA",
+        "#E5D6C8",
+        "#7BA765",
+        "#5489B9"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 294,
+      "cites": 117,
+      "matched_keywords": [
+        "graph"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名；节点与边的高亮方式可对标图结构地质模型更新。",
+      "caption_excerpt": ""
+    },
+    {
+      "id": "nature-2025-pmc12422973",
+      "doc": 1951,
+      "title": "Redox-driven mineral and organic associations in Jezero Crater, Mars",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-09-10",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-09413-0",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09413-0",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12422973",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09413-0/MediaObjects/41586_2025_9413_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09413-0/MediaObjects/41586_2025_9413_Fig1_HTML.png",
+      "palette_hex": [
+        "#887876",
+        "#A69997",
+        "#585855",
+        "#769799",
+        "#CAB8B2"
+      ],
+      "color_families": [
+        "red-coral",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 509,
+      "cites": 119,
+      "matched_keywords": [
+        "geological"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "The Perseverance rover has explored and sampled igneous and sedimentary rocks within Jezero Crater to characterize early Martian geological processes and…"
+    },
+    {
+      "id": "nature-2025-pmc11735387",
+      "doc": 3169,
+      "title": "Sulfide-rich continental roots at cratonic margins formed by carbonated melts",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-01-08",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-024-08316-w",
+      "doi_url": "https://doi.org/10.1038/s41586-024-08316-w",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc11735387",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08316-w/MediaObjects/41586_2024_8316_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-08316-w/MediaObjects/41586_2024_8316_Fig1_HTML.png",
+      "palette_hex": [
+        "#B9B8B8",
+        "#FDD6EA",
+        "#DDD5C4",
+        "#B8A888",
+        "#B59554"
+      ],
+      "color_families": [
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 619,
+      "cites": 33,
+      "matched_keywords": [
+        "crust",
+        "mantle"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "The cratonic crust contains abundant mineral deposits of metals such as gold, copper and rare earths1-5 and is underlain by a thick mantle lithosphere rich in…"
+    },
+    {
+      "id": "nature-2025-pmc12711566",
+      "doc": 1558,
+      "title": "Titan’s strong tidal dissipation precludes a subsurface ocean",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-12-17",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-09818-x",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09818-x",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12711566",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09818-x/MediaObjects/41586_2025_9818_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09818-x/MediaObjects/41586_2025_9818_Fig1_HTML.png",
+      "palette_hex": [
+        "#B7B7B9",
+        "#2B5C8F",
+        "#C84B31",
+        "#2E8B57",
+        "#D98C26"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 843,
+      "cites": 44,
+      "matched_keywords": [
+        "subsurface"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "The Cassini mission provided unprecedented insights into Saturn's largest moon, Titan, from its atmosphere to the deep interior1. The moon's large measured…"
+    },
+    {
+      "id": "nature-2025-pmc12240832",
+      "doc": 2238,
+      "title": "Ultra-depleted mantle source of basalts from the South Pole-Aitken basin",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-07-09",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-09131-7",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09131-7",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12240832",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09131-7/MediaObjects/41586_2025_9131_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09131-7/MediaObjects/41586_2025_9131_Fig1_HTML.png",
+      "palette_hex": [
+        "#767777",
+        "#595959",
+        "#969696",
+        "#B7B7B7",
+        "#0D1397"
+      ],
+      "color_families": [
+        "blue-teal",
+        "neutral-contrast"
+      ],
+      "width": 685,
+      "height": 357,
+      "cites": 47,
+      "matched_keywords": [
+        "mantle"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Lunar mare basalts illuminate the nature of the Moon's mantle, the lunar compositional asymmetry and the early lunar magma ocean (LMO)1-3. However, the…"
+    },
+    {
+      "id": "nature-2024-pmc11541214",
+      "doc": 3400,
+      "title": "India-Eurasia convergence speed-up by passive-margin sediment subduction",
+      "journal": "Nature",
+      "year": 2024,
+      "date": "2024-11-06",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-024-08069-6",
+      "doi_url": "https://doi.org/10.1038/s41586-024-08069-6",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2024-pmc11541214",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08069-6/MediaObjects/41586_2024_8069_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-024-08069-6/MediaObjects/41586_2024_8069_Fig1_HTML.png",
+      "palette_hex": [
+        "#B7B7B7",
+        "#F3E8D7",
+        "#E4C896",
+        "#D6AA56",
+        "#C7D5E4"
+      ],
+      "color_families": [
+        "blue-teal",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 536,
+      "cites": 36,
+      "matched_keywords": [
+        "geological"
+      ],
+      "matched_facets": [],
+      "tech_line": "D",
+      "tech_line_cn": "图结构动态三维地质模型更新",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "The fast increase of convergence rate between India and Eurasia around 65 million years ago (Ma)-from approximately 8 cm yr-1 to a peak rate of approximately…"
+    },
+    {
+      "id": "nature-2026-pmc12851929",
+      "doc": 1402,
+      "title": "A benchmark of expert-level academic questions to assess AI capabilities",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-01-28",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-025-09962-4",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09962-4",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc12851929",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09962-4/MediaObjects/41586_2025_9962_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-09962-4/MediaObjects/41586_2025_9962_Fig1_HTML.png",
+      "palette_hex": [
+        "#FBD8D8",
+        "#FDA8AB",
+        "#A7A7A7",
+        "#4C2829",
+        "#7C7C7C"
+      ],
+      "color_families": [
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 328,
+      "cites": 1207,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-ai-comp-pat-pipeline"
+      ],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Benchmarks are important tools for tracking the rapid advancements in large language model (LLM) capabilities. However, benchmarks are not keeping pace in…"
+    },
+    {
+      "id": "nature-2026-pmc13293856",
+      "doc": 831,
+      "title": "Mining triggers extensive additional deforestation in sub-Saharan Africa",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-06-03",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10551-2",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10551-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13293856",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10551-2/MediaObjects/41586_2026_10551_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10551-2/MediaObjects/41586_2026_10551_Fig1_HTML.png",
+      "palette_hex": [
+        "#B6B7B7",
+        "#F5E7D8",
+        "#1A0525",
+        "#471347",
+        "#F3DBA9"
+      ],
+      "color_families": [
+        "purple-violet",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 585,
+      "cites": 8,
+      "matched_keywords": [
+        "mining"
+      ],
+      "matched_facets": [
+        "hero-disc-energy-env-pat-pipeline"
+      ],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名；矿区尺度空间图与时间序列并置，适合示范工程成效展示。",
+      "caption_excerpt": "Demand for minerals sourced from sub-Saharan Africa is expanding rapidly1-5. If poorly managed, mining expansion poses a key threat to tropical forests across…"
+    },
+    {
+      "id": "nature-2026-pmc13293856-fig2",
+      "doc": 9429,
+      "title": "Mining triggers extensive additional deforestation in sub-Saharan Africa",
+      "journal": "Nature",
+      "year": 2026,
+      "date": "2026-06-03",
+      "tier": "flagship",
+      "section": "results",
+      "figure": "Fig. 2",
+      "pattern": "quantitative-benchmark",
+      "pattern_cn": "定量基准图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-026-10551-2",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10551-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2026-pmc13293856-fig2",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10551-2/MediaObjects/41586_2026_10551_Fig2_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-10551-2/MediaObjects/41586_2026_10551_Fig2_HTML.png",
+      "palette_hex": [
+        "#B9B9B9",
+        "#C67777",
+        "#E5C7C7",
+        "#B95656",
+        "#949494"
+      ],
+      "color_families": [
+        "red-coral"
+      ],
+      "width": 685,
+      "height": 639,
+      "cites": 8,
+      "matched_keywords": [
+        "mining"
+      ],
+      "matched_facets": [
+        "results-disc-energy-env-pat-quantitative-benchmark"
+      ],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴多方法同图对比与误差带呈现，指标轴和图例位置可直接迁移到反演精度对比；矿区尺度空间图与时间序列并置，适合示范工程成效展示。",
+      "caption_excerpt": "Estimated total additional (direct and offsite) deforestation after mining is detected, across time and space in sub-Saharan Africa.a,c,e,g, Additional…"
+    },
+    {
+      "id": "cell-2026-10-1016-j-cell-2026-06-010",
+      "doc": 724,
+      "title": "Whole-cell particle-based digital twin simulations from 4D lattice light-sheet microscopy data",
+      "journal": "Cell",
+      "year": 2026,
+      "date": "2026-06-30",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "bio-med",
+      "doi": "10.1016/j.cell.2026.06.010",
+      "doi_url": "https://doi.org/10.1016/j.cell.2026.06.010",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=cell-2026-10-1016-j-cell-2026-06-010",
+      "image_hd": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867426006975-gr1_lrg.jpg",
+      "image_preview": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867426006975-gr1.jpg",
+      "palette_hex": [
+        "#042604",
+        "#010081",
+        "#0103E9",
+        "#026603",
+        "#9B9B9B"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald"
+      ],
+      "width": 507,
+      "height": 927,
+      "cites": 3,
+      "matched_keywords": [
+        "digital twin"
+      ],
+      "matched_facets": [],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名；虚实对照的双栏结构可对标工作面透明地质孪生展示。",
+      "caption_excerpt": "We introduce a whole-cell digital twin framework that integrates four-dimensional (4D) (x, y, z, and t) lattice light-sheet microscopy with particle-based…"
+    },
+    {
+      "id": "nature-2025-pmc12137123",
+      "doc": 2737,
+      "title": "Long-term impact and biological recovery in a deep-sea mining track",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-03-26",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41586-025-08921-3",
+      "doi_url": "https://doi.org/10.1038/s41586-025-08921-3",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12137123",
+      "image_hd": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12137123.1/41586_2025_8921_Fig1_HTML.jpg",
+      "image_preview": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12137123.1/41586_2025_8921_Fig1_HTML.jpg",
+      "palette_hex": [
+        "#2891C5",
+        "#C5FDD7",
+        "#9AF8FD",
+        "#9BC8FD",
+        "#66A6B5"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald"
+      ],
+      "width": 722,
+      "height": 582,
+      "cites": 123,
+      "matched_keywords": [
+        "mining"
+      ],
+      "matched_facets": [],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；矿区尺度空间图与时间序列并置，适合示范工程成效展示。",
+      "caption_excerpt": "Deep-sea polymetallic nodule mining is in the exploration phase at present with some groups proposing a move towards extraction within years1. Management of…"
+    },
+    {
+      "id": "nature-2025-pmc12003158",
+      "doc": 2702,
+      "title": "Mastering diverse control tasks through world models",
+      "journal": "Nature",
+      "year": 2025,
+      "date": "2025-04-02",
+      "tier": "flagship",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41586-025-08744-2",
+      "doi_url": "https://doi.org/10.1038/s41586-025-08744-2",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-2025-pmc12003158",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-08744-2/MediaObjects/41586_2025_8744_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-025-08744-2/MediaObjects/41586_2025_8744_Fig1_HTML.png",
+      "palette_hex": [
+        "#A6FFE0",
+        "#A7C9FE",
+        "#E6D6FF",
+        "#446A33",
+        "#15270C"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald",
+        "purple-violet"
+      ],
+      "width": 685,
+      "height": 245,
+      "cites": 2636,
+      "matched_keywords": [],
+      "matched_facets": [
+        "hero-disc-ai-comp-pat-pipeline"
+      ],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名。",
+      "caption_excerpt": "Training process of Dreamer.The world model encodes sensory inputs xt using the encoder (enc) into discrete representations zt that are predicted by a…"
+    },
+    {
+      "id": "nature-cardiovascular-research-2026-pmc13561879",
+      "doc": 5817,
+      "title": "Accounting for uncertainty in computational models of ventricular tachycardia improves ablation guidance",
+      "journal": "Nat Cardiovasc Res",
+      "year": 2026,
+      "date": "2026-08-14",
+      "tier": "subjournal",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "pipeline",
+      "pattern_cn": "流程图",
+      "discipline": "bio-med",
+      "doi": "10.1038/s44161-026-00856-w",
+      "doi_url": "https://doi.org/10.1038/s44161-026-00856-w",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-cardiovascular-research-2026-pmc13561879",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs44161-026-00856-w/MediaObjects/44161_2026_856_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44161-026-00856-w/MediaObjects/44161_2026_856_Fig1_HTML.png",
+      "palette_hex": [
+        "#A8A8A8",
+        "#0302A7",
+        "#C7E6D6",
+        "#A8AADA",
+        "#0446AB"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald"
+      ],
+      "width": 685,
+      "height": 143,
+      "cites": 0,
+      "matched_keywords": [
+        "uncertainty"
+      ],
+      "matched_facets": [],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴输入、模型、输出的横向分区与箭头层级，模块框只保留关键变量名；不确定性用区间或透明度表达，避免只报单点估计。",
+      "caption_excerpt": "Personalized 'digital twin' technology has the potential to revolutionize target guidance for catheter ablation therapy of ventricular tachycardia (VT);…"
+    },
+    {
+      "id": "science-advances-2026-pmc13763926",
+      "doc": 7741,
+      "title": "High-precision 81 Kr dating overcomes radiocarbon limits in Late Pleistocene groundwater",
+      "journal": "Sci Adv",
+      "year": 2026,
+      "date": "2026-11-13",
+      "tier": "oa-series",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1126/sciadv.aef6864",
+      "doi_url": "https://doi.org/10.1126/sciadv.aef6864",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=science-advances-2026-pmc13763926",
+      "image_hd": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13763926.1/sciadv.aef6864-f1.webp",
+      "image_preview": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13763926.1/sciadv.aef6864-f1.webp",
+      "palette_hex": [
+        "#C1DBA7",
+        "#F4F4D2",
+        "#B8D4E5",
+        "#A7A7A7",
+        "#879977"
+      ],
+      "color_families": [
+        "blue-teal",
+        "green-emerald",
+        "amber-gold"
+      ],
+      "width": 1600,
+      "height": 1138,
+      "cites": 0,
+      "matched_keywords": [
+        "groundwater"
+      ],
+      "matched_facets": [],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大。",
+      "caption_excerpt": "Groundwater preserves continental hydroclimate signals, but its use as a Late Pleistocene archive is limited by uncertainties in radiocarbon (14C) dating…"
+    },
+    {
+      "id": "nature-geoscience-2026-10-1038-s41561-026-02123-w",
+      "doc": 5135,
+      "title": "Palaeoclimate constraints narrow uncertainty in future Arctic winter sea ice projections",
+      "journal": "Nat Geosci",
+      "year": 2026,
+      "date": "2026-10-16",
+      "tier": "subjournal",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "energy-env",
+      "doi": "10.1038/s41561-026-02123-w",
+      "doi_url": "https://doi.org/10.1038/s41561-026-02123-w",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-geoscience-2026-10-1038-s41561-026-02123-w",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41561-026-02123-w/MediaObjects/41561_2026_2123_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41561-026-02123-w/MediaObjects/41561_2026_2123_Fig1_HTML.png",
+      "palette_hex": [
+        "#B8B8BA",
+        "#C8C8E5",
+        "#FEE3C8",
+        "#D74748",
+        "#8A98A7"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 458,
+      "cites": 0,
+      "matched_keywords": [
+        "uncertainty"
+      ],
+      "matched_facets": [],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；不确定性用区间或透明度表达，避免只报单点估计。",
+      "caption_excerpt": "Arctic sea ice decline has been observed across all seasons and is projected to continue in the future. Relative to historical observations, climate models…"
+    },
+    {
+      "id": "nature-methods-2026-pmc13076229",
+      "doc": 6579,
+      "title": "Quantifying uncertainty in protein representations across models and tasks",
+      "journal": "Nat Methods",
+      "year": 2026,
+      "date": "2026-04-01",
+      "tier": "subjournal",
+      "section": "hero",
+      "figure": "Fig. 1",
+      "pattern": "multipanel",
+      "pattern_cn": "多面板主图",
+      "discipline": "ai-comp",
+      "doi": "10.1038/s41592-026-03028-7",
+      "doi_url": "https://doi.org/10.1038/s41592-026-03028-7",
+      "gallery_page": "https://daydayup-xq.github.io/cns-paper-figure-gallery/#fig=nature-methods-2026-pmc13076229",
+      "image_hd": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03028-7/MediaObjects/41592_2026_3028_Fig1_HTML.png",
+      "image_preview": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41592-026-03028-7/MediaObjects/41592_2026_3028_Fig1_HTML.png",
+      "palette_hex": [
+        "#DBC7C4",
+        "#FBEADA",
+        "#D9918D",
+        "#3887B7",
+        "#D42C2A"
+      ],
+      "color_families": [
+        "blue-teal",
+        "red-coral",
+        "amber-gold"
+      ],
+      "width": 685,
+      "height": 386,
+      "cites": 31,
+      "matched_keywords": [
+        "uncertainty"
+      ],
+      "matched_facets": [],
+      "tech_line": "E",
+      "tech_line_cn": "工作面透明地质保障",
+      "layout_notes": "借鉴主图加子图的叙事顺序，先总览后局部放大；不确定性用区间或透明度表达，避免只报单点估计。",
+      "caption_excerpt": "Biomolecular embeddings serve as efficient representations of sequence and structure, enabling tasks such as similarity searches, structure and function…"
+    }
+  ]
+}
