@@ -70,3 +70,21 @@
 2. 瞬变电磁与电阻率法无直接命中，大地电磁只有 1 张入选，电磁法图件需另找地球物理专业期刊对标。
 3. 物理约束神经网络无直接命中，用物理引导深度学习与地球物理信息建模两张近似对标。
 4. 画廊只收 2024 至 2026 年 CNS 体系图件，煤炭地质与矿井物探专业期刊的图件规范仍以目标期刊指南为准。
+
+## 2026 年 12 月 22 日扩充记录
+
+本轮从开放获取期刊与 arXiv 新增 61 张，总数 128 张。每条均打开论文页面核实题名、期刊、年份与 DOI 或 arXiv 号，与首轮 67 张按 DOI 去重，无重叠。图件直链 14 条为出版方或 PMC 官方单图链接，其余为论文页面链接并在条目 link_note 注明代表图编号。新增条目未取得实测色卡，palette_hex 留空，index.md 标未实测，不编造色值。
+
+| 方向 | 新增 | 主要来源 |
+|---|---|---|
+| 瞬变电磁、电阻率法、矿井物探 | 11 | Scientific Reports、Applied Sciences、Energies、Sensors |
+| 物理约束神经网络地球物理反演 | 13 | Scientific Reports、Remote Sensing、Applied Sciences、Minerals、Frontiers in Earth Science、arXiv |
+| 地震反演深度学习与三维解释 | 10 | Scientific Reports、Frontiers in Earth Science、Energies、Applied Sciences、Remote Sensing |
+| 煤矿地质、透明地质、数字孪生矿山 | 13 | Applied Sciences、Frontiers in Earth Science、Sensors、Scientific Reports、煤田地质与勘探、煤炭科学技术 |
+| 三维地质建模、图神经网络与多源融合 | 14 | Geoscientific Model Development、Scientific Reports、Frontiers in Earth Science、Remote Sensing、Applied Sciences、JGR Solid Earth、arXiv |
+
+筛选标准：与五条技术线直接相关优先，方法流程图与反演结果图优先，同一论文只取一张代表图。检索中多次遇到页面限流，相关候选改用其他已打开核实的论文补足，未纳入图号未经页面核实的候选。
+
+补齐的空白：瞬变电磁煤矿采空区三维反演、钻孔瞬变电磁、电阻率层析与矿井水害探测已有直接条目。物理信息深度学习在大地电磁、电阻率、地震波形与层析反演中的应用已有成组条目。透明工作面、智能开采地质保障、矿山数字孪生已有中文核心与开放获取期刊条目。
+
+仍未覆盖：瞬变电磁与三维地震真正联合反演的同图展示仍少，现有条目多为单方法。图神经网络动态更新地质模型的条目仍以静态建模为主，增量更新过程图不足。新增条目普遍缺实测色卡，后续可按需逐图取色补入 palettes.md。
